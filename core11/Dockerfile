@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/runtime:11.0-preview
+FROM mcr.microsoft.com/dotnet/runtime:11.0.1
 
 # Setup our entrypoint
 ENV BIN_DIR=/usr/local/bin/ DOCKERIZE_VERSION=v0.6.1 DOCKERIZE=false
